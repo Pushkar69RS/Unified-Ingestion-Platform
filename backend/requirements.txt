@@ -1,0 +1,18 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+sqlalchemy>=2.0.35
+pydantic>=2.9.0
+pyarrow>=18.0.0
+fsspec>=2024.10.0
+cryptography>=43.0.0
+httpx>=0.27.0
+tzdata>=2024.1
+pytest>=8.3.0
+
+# Optional Cloud & External DB Drivers (install when targeting AWS/Azure/Postgres)
+# s3fs>=2024.10.0
+# boto3>=1.35.0
+# adlfs>=2024.7.0
+# azure-keyvault-secrets>=4.8.0
+# azure-identity>=1.19.0
+# psycopg2-binary>=2.9.9
